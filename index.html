@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a2e"><meta name="description" content="مستر ناخدا؛ تجربه‌ای متفاوت از خرید خوراکی‌ها و محصولات منتخب خارجی">
+  <title>مستر ناخدا | فروشگاه محصولات منتخب</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar"><div class="wrap topbar-inner"><span>✦ کیفیتی برای سلیقه‌های خاص</span><div><a href="#tracking">پیگیری سفارش</a><a href="#contact">پشتیبانی و تماس</a></div></div></div>
+  <header class="header"><div class="wrap header-main">
+    <a class="brand" href="#home" aria-label="مستر ناخدا"><span class="brand-mark">⚓</span><span><b>مستر ناخدا</b><small>MR. NAKHODA · PREMIUM SELECTION</small></span></a>
+    <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="نام محصول موردنظرت را جستجو کن..." aria-label="جستجوی محصولات"><button aria-label="جستجو">⌕</button></form>
+    <div class="header-actions"><button class="text-action" id="accountBtn">ورود / حساب کاربری</button><button class="cart-btn" id="cartBtn">سبد خرید <span id="cartCount">۰</span></button></div>
+  </div>
+  <nav class="nav"><div class="wrap nav-inner"><a class="active" href="#home">خانه</a><a href="#categories">دسته‌بندی‌ها</a><a href="#products">محصولات</a><a href="#about">درباره ما</a><a href="#contact">تماس با ما</a></div></nav></header>
+  <main id="home">
+    <section class="hero wrap" aria-label="پیشنهادهای ویژه">
+      <div class="hero-image" id="heroImage"><div class="hero-shade"></div></div>
+      <div class="hero-content"><span class="eyebrow">A WORLD OF TASTE</span><h1 id="heroTitle">طعم‌های خاص، انتخابی متفاوت</h1><p id="heroText">مجموعه‌ای از خوراکی‌ها و محصولات منتخب برای لحظه‌های خوشمزه‌تر.</p><a class="gold-button" href="#products">مشاهده محصولات <span>←</span></a></div>
+      <button class="slide-arrow prev" id="prevSlide" aria-label="اسلاید قبلی">‹</button><button class="slide-arrow next" id="nextSlide" aria-label="اسلاید بعدی">›</button>
+      <div class="slide-dots" id="slideDots" aria-label="انتخاب تصویر"></div>
+      <div class="slide-counter" id="slideCounter">۰۱ / ۰۴</div>
+    </section>
+    <section class="benefits wrap"><div><i>✧</i><span><b>انتخاب باکیفیت</b><small>محصولات منتخب</small></span></div><div><i>♧</i><span><b>خرید آسان</b><small>تجربه ساده و دلپذیر</small></span></div><div><i>◈</i><span><b>پشتیبانی همراه</b><small>پاسخ‌گوی پرسش‌های شما</small></span></div><div><i>➤</i><span><b>ارسال سفارش</b><small>هماهنگی و پیگیری آسان</small></span></div></section>
+    <section class="section wrap" id="categories"><div class="section-heading"><div><span class="eyebrow">DISCOVER</span><h2>دسته‌بندی محصولات</h2></div><p>برای پیدا کردن انتخاب دلخواهت، از دسته‌بندی‌ها شروع کن.</p></div><div class="category-grid">
+      <button class="category" data-category="شکلات و شیرینی"><span class="cat-icon">🍫</span><b>شکلات و شیرینی</b><small>طعم‌های شیرین و خاص</small></button>
+      <button class="category" data-category="بیسکویت و اسنک"><span class="cat-icon">🍪</span><b>بیسکویت و اسنک</b><small>میان‌وعده‌های دوست‌داشتنی</small></button>
+      <button class="category" data-category="قهوه و نوشیدنی"><span class="cat-icon">☕</span><b>قهوه و نوشیدنی</b><small>برای لحظه‌های پرانرژی</small></button>
+      <button class="category" data-category="مواد غذایی"><span class="cat-icon">🥫</span><b>مواد غذایی</b><small>انتخاب‌های روزمره و خاص</small></button>
+    </div></section>
+    <section class="section products-section" id="products"><div class="wrap"><div class="section-heading"><div><span class="eyebrow">NAKHODA PICKS</span><h2>محصولات پیشنهادی</h2></div><div class="filter-row"><button class="filter active" data-filter="همه">همه</button><button class="filter" data-filter="شکلات و شیرینی">شکلات</button><button class="filter" data-filter="بیسکویت و اسنک">اسنک</button><button class="filter" data-filter="قهوه و نوشیدنی">نوشیدنی</button></div></div><div class="product-grid" id="productGrid"></div><p class="empty-state" id="emptyState" hidden>محصولی با این جستجو پیدا نشد.</p></div></section>
+    <section class="tracking wrap" id="tracking"><div><span class="eyebrow">ORDER FOLLOW-UP</span><h2>پیگیری سفارش</h2><p>برای بررسی وضعیت سفارش، کد پیگیری خود را وارد کن.</p></div><form id="trackingForm"><input id="trackingCode" placeholder="مثلاً NK-1406-1024" aria-label="کد پیگیری"><button class="gold-button">بررسی وضعیت</button><output id="trackingResult" aria-live="polite"></output></form></section>
+    <section class="about wrap" id="about"><div class="about-symbol">⚓</div><div><span class="eyebrow">OUR STORY</span><h2>دنیایی از طعم، با امضای ناخدا</h2><p>مستر ناخدا با نگاهی دقیق به انتخاب محصولات خوراکی، تجربه‌ای مرتب، خوش‌سلیقه و ساده از خرید آنلاین را دنبال می‌کند. این فروشگاه به‌تدریج با محصولات، اطلاعات و خدمات واقعی تکمیل خواهد شد.</p></div></section>
+  </main>
+  <footer id="contact"><div class="wrap footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">⚓</span><span><b>مستر ناخدا</b><small>MR. NAKHODA</small></span></a><div><b>ارتباط با ما</b><p>راه‌های ارتباطی و ساعات پاسخ‌گویی پس از نهایی‌شدن اطلاعات فروشگاه در این بخش درج می‌شود.</p></div><div><b>راهنمای خرید</b><p><a href="#tracking">پیگیری سفارش</a> · <a href="#products">مشاهده محصولات</a></p></div></div><div class="copyright">© مستر ناخدا — تمامی حقوق محفوظ است.</div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="cartDialog" class="dialog"><form method="dialog"><button class="close" aria-label="بستن">×</button></form><h3>سبد خرید شما</h3><div id="cartItems"></div><div class="cart-total" id="cartTotal"></div><p class="demo-note">این نسخه نمایشی است؛ ثبت سفارش و پرداخت آنلاین هنوز به سرور متصل نشده‌اند.</p></dialog>
+  <dialog id="accountDialog" class="dialog"><form method="dialog"><button class="close" aria-label="بستن">×</button></form><h3>حساب کاربری</h3><p>ورود و ثبت‌نام مشتریان پس از اتصال سامانه امن کاربران فعال می‌شود.</p><button class="gold-button" onclick="document.getElementById('accountDialog').close()">متوجه شدم</button></dialog>
+  <script src="app.js"></script>
+</body></html>
